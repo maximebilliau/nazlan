@@ -1,0 +1,64 @@
+# WordPress core files
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade/
+
+# WordPress configuration
+wp-config.php
+wp-config-local.php
+wp-config-production.php
+
+# WordPress uploads and cache
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/backup-db/
+/wp-content/backups/
+/wp-content/blogs.dir/
+/wp-content/upgrade/
+
+# WordPress plugins (keep custom plugins, ignore common ones)
+/wp-content/plugins/akismet/
+/wp-content/plugins/hello.php
+
+# WordPress themes (keep custom themes, ignore default ones)
+/wp-content/themes/twenty*/
+
+# Log files
+*.log
+error_log
+debug.log
+
+# htaccess backup files
+.htaccess.bk
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (if using build tools)
+node_modules/
+npm-debug.log*
+
+# Composer
+/vendor/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Private config files
+.private/
